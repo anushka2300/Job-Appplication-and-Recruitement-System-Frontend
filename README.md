@@ -10,7 +10,7 @@ copy .env.example .env
 npm run dev
 ```
 
-Set `VITE_API_BASE_URL` to the backend origin, for example `http://localhost:5000`.
+Set `BASE_URL` to the backend origin, for example `http://localhost:5000`.
 
 ## Scripts
 
