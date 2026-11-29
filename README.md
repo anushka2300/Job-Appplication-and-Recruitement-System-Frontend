@@ -17,7 +17,18 @@ Set `VITE_API_BASE_URL` to the backend origin, for example `http://localhost:500
 - `npm run dev` - start the Vite development server
 - `npm run build` - create a production build
 - `npm run lint` - run Oxlint
+- `npm test` - run the Vitest test suite
 - `npm run preview` - preview the production build
+
+## CI/CD
+
+The GitHub Actions workflow runs lint, tests, and a production build on every push and on pull requests targeting `main`. A successful push to `main` then builds and deploys the site to Vercel.
+
+To enable deployment, add these repository secrets in GitHub (**Settings > Secrets and variables > Actions**):
+
+- `VERCEL_TOKEN` - a Vercel access token
+- `VERCEL_ORG_ID` - the Vercel team or account ID
+- `VERCEL_PROJECT_ID` - the Vercel project ID
 
 ## Backend integration
 
